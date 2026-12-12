@@ -1,0 +1,19 @@
+# Core Dependencies (Milestones 1-3: Preprocessing, Claim Extraction, Retrieval, Dashboard)
+streamlit>=1.36.0
+pandas>=2.2.0
+numpy>=1.26.0
+nltk>=3.8.1
+
+# Milestone 4: Pretrained NLI Verification (DeBERTa-v3 / RoBERTa MNLI)
+transformers>=4.41.0
+torch>=2.3.0
+sentencepiece>=0.2.0
+safetensors>=0.4.3
+
+# Testing
+pytest>=8.2.0
+
+# Optional / Upcoming Milestones:
+# sentence-transformers>=3.0.0   # Optional dense embedding retriever for Module 3
+# spacy>=3.7.4
+# plotly>=5.22.0

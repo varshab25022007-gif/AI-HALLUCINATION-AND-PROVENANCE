@@ -1,0 +1,24 @@
+{
+  "source_name": "Curated Local Reference: Physical Science & World Landmarks",
+  "source_reference": "data/sample_evidence/science_and_landmarks.json",
+  "evidence_version": "1.0.0",
+  "last_updated": "2026-12-12",
+  "passages": [
+    {
+      "evidence_id": "EVD-SCI-001",
+      "evidence_text": "Pure liquid water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure."
+    },
+    {
+      "evidence_id": "EVD-SCI-002",
+      "evidence_text": "Photovoltaic solar panels convert sunlight directly into electricity using semiconductor materials."
+    },
+    {
+      "evidence_id": "EVD-SCI-003",
+      "evidence_text": "Marie Curie discovered polonium and radium and won two Nobel Prizes, in Physics (1903) and Chemistry (1911)."
+    },
+    {
+      "evidence_id": "EVD-LAND-001",
+      "evidence_text": "The Eiffel Tower was completed in 1889 in Paris, France and was designed by Gustave Eiffel's engineering company."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source_name": "Curated Local Reference: Astronomy & Spaceflight",
+  "source_reference": "data/sample_evidence/astronomy_spaceflight.json",
+  "evidence_version": "1.0.0",
+  "last_updated": "2026-12-12",
+  "passages": [
+    {
+      "evidence_id": "EVD-ASTRO-001",
+      "evidence_text": "Earth orbits the Sun at an average distance of approximately 149.6 million kilometers (one astronomical unit)."
+    },
+    {
+      "evidence_id": "EVD-ASTRO-002",
+      "evidence_text": "Mars has two small natural moons named Phobos and Deimos."
+    },
+    {
+      "evidence_id": "EVD-ASTRO-003",
+      "evidence_text": "Mercury is the closest planet to the Sun in the Solar System, and Venus is the hottest planet due to its dense carbon dioxide atmosphere."
+    },
+    {
+      "evidence_id": "EVD-ASTRO-004",
+      "evidence_text": "NASA's Apollo 11 mission landed the first humans on the Moon in July 1969, with Neil Armstrong and Buzz Aldrin walking on the lunar surface."
+    },
+    {
+      "evidence_id": "EVD-ASTRO-005",
+      "evidence_text": "The Moon revolves around the Earth in an elliptical orbit with a sidereal orbital period of about 27.3 days."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_name": "Curated Local Reference: Computing & Web Standards",
+  "source_reference": "data/sample_evidence/computing_and_web.json",
+  "evidence_version": "1.0.0",
+  "last_updated": "2026-12-12",
+  "passages": [
+    {
+      "evidence_id": "EVD-COMP-001",
+      "evidence_text": "Python 3.11 was released in October 2022 and introduced substantial interpreter speed improvements."
+    },
+    {
+      "evidence_id": "EVD-COMP-002",
+      "evidence_text": "The Hypertext Transfer Protocol (HTTP) was originally developed by Tim Berners-Lee and his team at CERN."
+    },
+    {
+      "evidence_id": "EVD-COMP-003",
+      "evidence_text": "Ada Lovelace wrote detailed notes on Charles Babbage's Analytical Engine in the 1840s, including an algorithm intended for the machine."
+    }
+  ]
+}
